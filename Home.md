@@ -1,6 +1,3 @@
-# Home
-
-
 **Integrating the Rekmob SDK for iOS projects** (English)
 
 - [iOS Banner Integration](https://github.com/rekmob/ios-sdk/wiki/iOS-Banner-Integration)
