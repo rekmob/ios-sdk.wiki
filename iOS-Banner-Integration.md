@@ -13,6 +13,13 @@ RekmobCore.framework
 RekmobCoreResources.bundle
 GoogleMobileAds.framework
 ```
+![Copied to the project](http://rekmob.s3.amazonaws.com/rekmobWiki/ios/img/ss1.png)
+
+![Added to the project](http://rekmob.s3.amazonaws.com/rekmobWiki/ios/img/ss2.png)
+
+![Added to the project](http://rekmob.s3.amazonaws.com/rekmobWiki/ios/img/ss3.png)
+
+
 ### 4) Add "-ObjC" to "Other Linker Flags" in current target's Build Settings 
 
  ss
