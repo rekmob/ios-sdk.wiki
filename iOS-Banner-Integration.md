@@ -1,14 +1,18 @@
-###1) Download rekmob ios sdk(includes RekmobCore.framework and RekmobCoreResources.bundle)
+###1) Download rekmob ios sdk
 
+It includes **RekmobCore.framework** and **RekmobCoreResources.bundle**
 > To download: https://rekmob.s3.amazonaws.com/sdk/latest-ios.zip
 
 ### 2) Download Google Mobile Ad Sdk
-
-> To download: http://developer.android.com/google/play-services/setup.html
+It includes **GoogleMobileAds.framework**
+> To download: https://developers.google.com/mobile-ads-sdk/download#downloadios
 
 ### 3) Copy 3 files into your project then add to your project
- ss
-
+```
+RekmobCore.framework
+RekmobCoreResources.bundle
+GoogleMobileAds.framework
+```
 ### 4) Add "-ObjC" to "Other Linker Flags" in current target's Build Settings 
 
  ss
