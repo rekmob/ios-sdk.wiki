@@ -80,7 +80,14 @@ self.adView.frame = CGRectMake(0,self.view.bounds.size.height - REKMOB_BANNER_SI
 [self.adView loadAd];
 ```
 
+- add a method which returns the UIViewController where the add will be placed in
+```
+-(UIViewController *)viewControllerForPresentingModalView{
+  return self;
+}
+```
 ![Code preview](http://rekmob.s3.amazonaws.com/rekmobWiki/ios/img/ss9.png)
+
 
 
 
